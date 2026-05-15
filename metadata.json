@@ -1,0 +1,6 @@
+{
+  "name": "Visionary Gallery",
+  "description": "A modern, private personal image gallery powered by Supabase and Next.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
